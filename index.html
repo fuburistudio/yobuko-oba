@@ -137,12 +137,15 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
 .don-card h3{font-family:var(--mincho);font-weight:500;font-size:var(--fs-5);letter-spacing:.2em}
 .don-card .price{font-family:var(--latin);font-size:var(--fs-5);letter-spacing:.02em}
 .don-card .price span{font-family:var(--gothic);font-size:var(--fs-1);color:var(--ink-3);margin-left:4px}
+.don-card .price i{font-family:var(--mincho);font-style:normal;font-size:var(--fs-2);color:var(--ink-2);margin-right:6px}
+.don-card .opt{margin-top:-4px;font-family:var(--mincho);font-size:var(--fs-2);letter-spacing:.1em;color:var(--ink-2)}
 .don-card p{grid-column:1/-1;font-size:var(--fs-2);color:var(--ink-2);line-height:1.9;margin-top:6px}
-.don-card.has-img{grid-template-columns:minmax(0,1fr) clamp(96px,11vw,150px);gap:6px 24px}
+.don-card.has-img{grid-template-columns:minmax(0,1fr) clamp(104px,13vw,180px);gap:6px 24px}
 .don-card.has-img > *{grid-column:1}
 .don-card.has-img .price{grid-row:3}
-.don-card.has-img p{grid-row:4}
-.don-card.has-img .don-img{grid-column:2;grid-row:1/5;align-self:center;width:100%;height:auto;filter:drop-shadow(0 12px 18px rgba(26,26,26,.28))}
+.don-card.has-img .opt{grid-row:4}
+.don-card.has-img p{grid-row:5}
+.don-card.has-img .don-img{grid-column:2;grid-row:1/6;align-self:center;width:100%;height:auto;filter:drop-shadow(0 12px 18px rgba(26,26,26,.28))}
 
 .menu-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);margin-top:clamp(48px,6vw,80px)}
 .menu-gallery figure{margin:0}
@@ -162,6 +165,8 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
 .dishes li.has-img{align-items:center;padding:6px 0 10px}
 .dishes li img{order:-1;flex:none;width:clamp(96px,10vw,132px);height:auto;margin-right:8px;filter:drop-shadow(0 10px 14px rgba(26,26,26,.25))}
 .sub-menu h3.sub-h{margin-top:40px}
+.dishes li em{font-style:normal;font-family:var(--gothic);font-size:var(--fs-1);color:var(--ink-3);letter-spacing:.1em;margin-left:-4px}
+.dish-note{font-size:var(--fs-1);color:var(--ink-3);letter-spacing:.1em;margin-top:6px}
 .courses{list-style:none;margin-bottom:20px}
 .courses li{padding:16px 0 18px;border-bottom:1px solid var(--line)}
 .courses li:first-child{padding-top:4px}
@@ -366,17 +371,19 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
         <ul class="sizes">
           <li><b>大</b><span>3,300<small>円</small></span></li>
           <li><b>中</b><span>2,700<small>円</small></span></li>
-          <li><b>小</b><span>2,300<small>円</small></span></li>
+          <li><b>小</b><span>2,400<small>円</small></span></li>
         </ul>
-        <p>ネタはその日の仕入れで毎日変わります。<br>サイズによって、ネタの数と種類も変わります。</p>
+        <p>ネタは、その日の仕入れで日替わり。<br>大・中・小で変わるのは、ご飯の量ではなくネタの種類とボリューム。<br>ご飯の量はお好みで調整できます（小の大盛りはできません）。</p>
       </div>
     </article>
 
     <div class="don-grid">
-      <div class="don-card has-img"><small>其の二</small><h3>海鮮丼プレミアム</h3><span class="price">4,800<span>円</span></span><p>海鮮丼に、うにをのせて。</p><span class="don-img don-mark" aria-hidden="true">極</span></div>
-      <div class="don-card has-img"><small>其の三</small><h3>生うに丼</h3><span class="price">4,800<span>円</span></span><p>とろけるように濃厚な生うにを、一面に。</p><span class="don-img don-mark" aria-hidden="true">雲丹</span></div>
-      <div class="don-card has-img"><small>其の四</small><h3>本マグロ丼</h3><span class="price">2,700<span>円</span></span><p>本マグロを、たっぷりと。</p><img class="don-img" src="images/maguro-cut.webp" alt="赤身・中トロ・炙り・ねぎとろをのせた本マグロ丼" loading="lazy"></div>
-      <div class="don-card has-img"><small>其の五</small><h3>イカ明太子丼</h3><span class="price">2,400<span>円</span></span><p>呼子のいかと、塩辛すぎない明太子。</p><img class="don-img" src="images/ika-don-cut.webp" alt="呼子のいかと明太子をのせたイカ明太子丼" loading="lazy"></div>
+      <div class="don-card has-img"><small>其の二</small><h3>生ウニ丼</h3><span class="price">5,500<span>円</span></span><span class="opt">特特盛 12,000円</span><p>唐津・仙崎・利尻・礼文・落石・北方四島。旬の産地から、最高級の生うにを。</p><img class="don-img" src="images/uni-don-cut.webp" alt="生うにを一面にのせた生ウニ丼" loading="lazy"></div>
+      <div class="don-card has-img"><small>其の三</small><h3>ウニイクラ丼</h3><span class="price">5,200<span>円</span></span><span class="opt">特特盛 12,000円</span><p>生うにと大粒のいくらを、半分ずつ。</p><img class="don-img" src="images/uni-ikura-cut.webp" alt="生うにといくらを半分ずつのせたウニイクラ丼" loading="lazy"></div>
+      <div class="don-card has-img"><small>其の四</small><h3>極上イクラ丼</h3><span class="price">4,800<span>円</span></span><span class="opt">特特盛 11,000円</span><p>新物入荷。大粒の天然鮭の卵を、たっぷりと。</p><img class="don-img" src="images/ikura-don-cut.webp" alt="大粒のいくらを一面にのせた極上イクラ丼" loading="lazy"></div>
+      <div class="don-card has-img"><small>其の五</small><h3>本マグロ丼</h3><span class="price"><i>上</i>2,700<span>円</span></span><span class="opt">特上 3,800円</span><p>赤身の最高部位・天身から、大トロ・脳天・カマトロまで。その日いちばんの部位を。</p><img class="don-img" src="images/maguro-cut.webp" alt="赤身・大トロ・炙り・ねぎとろをのせた本マグロ丼" loading="lazy"></div>
+      <div class="don-card has-img"><small>其の六</small><h3>イカ明太丼</h3><span class="price">2,700<span>円</span></span><p>呼子のいかと、明太子。</p><img class="don-img" src="images/ika-don-cut.webp" alt="呼子のいかと明太子をのせたイカ明太丼" loading="lazy"></div>
+      <div class="don-card has-img"><small>其の七</small><h3>イカウニ丼</h3><span class="price">3,900<span>円</span></span><p>呼子のいかに、生うにを合わせて。</p><span class="don-img don-mark" aria-hidden="true">烏賊</span></div>
     </div>
 
     <div class="menu-gallery">
@@ -387,27 +394,47 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
 
     <div class="sub-menu">
       <div>
-        <h3>一品</h3>
+        <h3>イカ刺し<small>呼子名物</small></h3>
         <ul class="dishes">
-          <li class="has-img"><img src="images/ika-sashimi-cut.webp" alt="呼子のイカ刺し" loading="lazy">呼子のイカ刺し<span>2,000円</span></li>
-          <li>刺身皿<span>2,200円</span></li>
-          <li>ゲソ甘露醤油炙り<span>700円</span></li>
+          <li class="has-img"><img src="images/ika-sashimi-cut.webp" alt="透きとおった呼子のイカ刺し" loading="lazy">呼子イカ刺し<span>2,500円</span></li>
+          <li>イカ刺し定食<em>ご飯・刺身付き</em><span>2,900円</span></li>
         </ul>
-        <h3 class="sub-h">定食</h3>
+        <p class="dish-note">イカ刺しにご飯をつける場合は ＋100円</p>
+        <h3 class="sub-h">お刺身</h3>
         <ul class="dishes">
-          <li class="has-img"><img src="images/nitsuke-cut.webp" alt="その日の魚の煮付け定食" loading="lazy">本日の煮付け定食<span>2,700円</span></li>
+          <li>刺身皿<span>2,400円</span></li>
+          <li>マグロ刺し<span>2,500円</span></li>
+          <li>マグロ盛り合わせ<span>2,700円〜</span></li>
+          <li>おまかせユッケ<span>2,200円</span></li>
+          <li>マグロユッケ丼<span>2,700円</span></li>
+          <li>サバ刺し<span>2,600円</span></li>
+          <li>胡麻サバ<span>2,600円</span></li>
+        </ul>
+        <h3 class="sub-h">煮物・焼物</h3>
+        <ul class="dishes">
+          <li class="has-img"><img src="images/nitsuke-cut.webp" alt="その日の魚の煮つけ定食" loading="lazy">本日の煮つけ定食<span>2,700円</span></li>
+          <li>本マグロ煮つけ<span>2,700円</span></li>
         </ul>
       </div>
       <div>
         <div class="sub-photo ph" data-label="PHOTO ― 銘酒"><img src="images/gm-sake-bottles.jpg" alt="十四代などの銘酒" onerror="this.remove()"></div>
-        <h3>夜のコース<small>完全予約制</small></h3>
+        <h3>ご飯・小鉢</h3>
+        <ul class="dishes">
+          <li>ゲソ煮<span>900円</span></li>
+          <li>ゲソ甘露醤油炙り<span>900円</span></li>
+          <li>イカ明太<span>900円</span></li>
+          <li>イカウニ<span>1,400円</span></li>
+          <li>明太子<span>250円</span></li>
+          <li>ご飯<span>200円</span></li>
+        </ul>
+        <h3 class="sub-h">夜のコース<small>完全予約制</small></h3>
         <ul class="courses">
           <li><p class="c-name">お食事コース<span>8,500<small>円</small></span></p><p class="c-meta">全7品・4〜18名様</p><p class="c-desc">唐津・呼子の地魚を、季節の料理で。</p></li>
           <li><p class="c-name">地酒ペアリングコース<span>12,000<small>円</small></span></p><p class="c-meta">全7品・4〜18名様</p><p class="c-desc">地魚の料理に、全国の地酒を合わせて。</p></li>
           <li><p class="c-name">プレミアム地酒ペアリング<span>15,000<small>円</small></span></p><p class="c-meta">全7品・3〜18名様</p><p class="c-desc">十四代・而今・飛露喜などの銘酒とともに。</p></li>
           <li><p class="c-name">おまかせコース<span>22,000<small>円</small></span></p><p class="c-meta">全7品・2〜12名様</p><p class="c-desc">その日いちばんの、呼子・玄界灘の地魚を。</p></li>
         </ul>
-        <p class="note">価格はすべて税込です。ご予約はお電話または食べログから。</p>
+        <p class="note">価格はすべて税込です。ネタ・内容は毎日変わります。ご予約はお電話または食べログから。</p>
       </div>
     </div>
   </section>
