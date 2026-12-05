@@ -142,6 +142,7 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
 .don-card p{grid-column:1/-1;font-size:var(--fs-2);color:var(--ink-2);line-height:1.9;margin-top:6px}
 .don-card.has-img{grid-template-columns:minmax(0,1fr) clamp(104px,13vw,180px);gap:6px 24px}
 .don-card.has-img > *{grid-column:1}
+.don-card.no-img > *{grid-column:1/-1}
 .don-card.has-img .price{grid-row:3}
 .don-card.has-img .opt{grid-row:4}
 .don-card.has-img p{grid-row:5}
@@ -241,7 +242,6 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
 .ft .logo{color:var(--paper);font-size:16px}
 .ft a{letter-spacing:.2em;border-bottom:1px solid #5A5750;padding-bottom:2px}
 
-.don-mark{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;border:1px solid var(--line);font-family:var(--mincho);font-weight:500;font-size:clamp(30px,3.2vw,46px);letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px var(--ink-3);filter:none}
 .welcome{margin-top:clamp(72px,9vw,128px);border-top:1px solid var(--ink);padding-top:clamp(32px,4vw,48px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px clamp(24px,4vw,64px)}
 .welcome-h{font-family:var(--latin);font-style:italic;font-size:var(--fs-6);line-height:1.1;letter-spacing:.02em}
 .welcome-h span{color:var(--shu);margin:0 .15em;font-style:normal}
@@ -383,7 +383,7 @@ section:not(.hero) > *:not(.wm):not(.space-side){position:relative;z-index:1}
       <div class="don-card has-img"><small>其の四</small><h3>極上イクラ丼</h3><span class="price">4,800<span>円</span></span><span class="opt">特特盛 11,000円</span><p>新物入荷。大粒の天然鮭の卵を、たっぷりと。</p><img class="don-img" src="images/ikura-don-cut.webp" alt="大粒のいくらを一面にのせた極上イクラ丼" loading="lazy"></div>
       <div class="don-card has-img"><small>其の五</small><h3>本マグロ丼</h3><span class="price"><i>上</i>2,700<span>円</span></span><span class="opt">特上 3,800円</span><p>赤身の最高部位・天身から、大トロ・脳天・カマトロまで。その日いちばんの部位を。</p><img class="don-img" src="images/maguro-cut.webp" alt="赤身・大トロ・炙り・ねぎとろをのせた本マグロ丼" loading="lazy"></div>
       <div class="don-card has-img"><small>其の六</small><h3>イカ明太丼</h3><span class="price">2,700<span>円</span></span><p>呼子のいかと、明太子。</p><img class="don-img" src="images/ika-don-cut.webp" alt="呼子のいかと明太子をのせたイカ明太丼" loading="lazy"></div>
-      <div class="don-card has-img"><small>其の七</small><h3>イカウニ丼</h3><span class="price">3,900<span>円</span></span><p>呼子のいかに、生うにを合わせて。</p><span class="don-img don-mark" aria-hidden="true">烏賊</span></div>
+      <div class="don-card no-img"><small>其の七</small><h3>イカウニ丼</h3><span class="price">3,900<span>円</span></span><p>呼子のいかに、生うにを合わせて。</p></div>
     </div>
 
     <div class="menu-gallery">
